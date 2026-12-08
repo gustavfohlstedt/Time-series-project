@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+statsmodels
+ipykernel
+# Kursbiblioteket tsa_lth, direkt från föreläsarens repo
+tsa-lth @ git+https://github.com/andreasjak/TimeSeriesAnalysis.git#subdirectory=TimeSeriesAnalysis-main/TimeSeriesAnalysis-main
